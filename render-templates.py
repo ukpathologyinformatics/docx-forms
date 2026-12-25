@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
 
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 import sys
 
 def make_variant_table_entry(gene=None,
